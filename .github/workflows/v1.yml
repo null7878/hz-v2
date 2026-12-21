@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: '8.7'
       - run: |
-          unzip -oq 刷新率工程-1.zip
+          unzip -oq 刷新率工程-2.zip
           cd refresh
           sh gen-keystore.sh
           gradle assembleDebug --no-daemon
